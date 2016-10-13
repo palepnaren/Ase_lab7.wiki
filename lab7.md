@@ -28,4 +28,4 @@ Now let's see few screen shorts of my html page evaluation using Yslow:
 
 ![Yslow](https://github.com/palepnaren/Ase_lab7/blob/master/documentations/Screen%20Shot%202016-10-12%20at%2010.29.15%20PM.png)
 
-I have showed only sharing for whatsApp and Facebook if u click u can share with the rest also by click with the respective social Media. Only thing u need to make sure is that u are logged in.
+I have showed only sharing for whatsApp and Facebook if you click you can share with the rest also by click with the respective social Media. Only thing you need to make sure is that you are logged in.
